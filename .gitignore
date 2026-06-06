@@ -1,0 +1,19 @@
+# Datasets
+*.parquet
+*.csv
+*.xlsx
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
